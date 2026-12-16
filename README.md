@@ -168,7 +168,14 @@ sbatch run_6_comparison.sh
 - [7] K. K. T. G., S. K. Addya, A. Satpathy, S. G. Koolagudi, *"NORD: NOde Ranking-based efficient virtual network embedding over single Domain substrate networks,"* Computer Networks, vol. 225, p. 109661, 2023. https://www.sciencedirect.com/science/article/pii/S1389128623001068
 
 ---
+---
 
+## Guided By
+
+- **Keerthan Kumar T G**  
+  Department of Information Science & Engineering, Siddaganga Institute of Technology (SIT), Tumakuru  
+  GitHub: [@Keerthankumar22](https://github.com/Keerthankumar22) | [Google Scholar](https://scholar.google.com/citations?user=fW7bzK8AAAAJ&hl=en)
+  
 ## Contributors
 
 - **Deepak Gowda K R** (`1SI24IS022`)
