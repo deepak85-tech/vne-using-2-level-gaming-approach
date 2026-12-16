@@ -159,13 +159,13 @@ sbatch run_6_comparison.sh
 
 ## References
 
-- [1] Matthias Rost, Alexander Elvers, *"ALIB: Algorithmic Library for Virtual Network Embedding,"* https://github.com/vnep-approx/alib, 2020.
-- [2] P. Zhang, H. Yao, Y. Liu, *"Virtual network embedding based on computing, network, and storage resource constraints,"* IEEE Internet of Things Journal, vol. 5, no. 5, pp. 3298–3304, 2017. DOI: https://doi.org/10.1109/JIOT.2017.2726120
-- [3] K. T. D. Nguyen, Q. Lu, C. Huang, *"Rethinking virtual link mapping in network virtualization,"* IEEE 92nd Vehicular Technology Conference (VTC2020-Fall), pp. 1–5, 2020. https://ieeexplore.ieee.org/document/9348799
-- [4] H. Cao, L. Yang, H. Zhu, *"Novel node-ranking approach and multiple topology attributes-based embedding algorithm for single-domain virtual network embedding,"* IEEE Internet of Things Journal, vol. 5, no. 1, pp. 108–120, 2018. DOI: https://doi.org/10.1109/JIOT.2017.2773489
-- [5] P. Zhang, *"Incorporating energy and load balance into virtual network embedding process,"* Computer Communications, vol. 129, pp. 80–88, 2018. DOI: https://doi.org/10.1016/j.comcom.2018.07.027
-- [6] A. Satpathy, M. N. Sahoo, L. Behera, C. Swain, *"ReMatch: An Efficient Virtual Data Center Re-Matching Strategy Based on Matching Theory,"* IEEE Transactions on Services Computing, 2022. DOI: https://doi.org/10.1109/TSC.2022.3183259
-- [7] K. K. T. G., S. K. Addya, A. Satpathy, S. G. Koolagudi, *"NORD: NOde Ranking-based efficient virtual network embedding over single Domain substrate networks,"* Computer Networks, vol. 225, p. 109661, 2023. https://www.sciencedirect.com/science/article/pii/S1389128623001068
+- [1] Z. Li, F. Yuan, and L. Ma, “A load balancing algorithm for solving multi-objective virtual network embedding,” *Transactions on Emerging Telecommunications Technologies*, vol. 33, no. 6, p. e4066, 2022, first published online on 12 August 2020.
+- [2] S. Tomaszek, R. Speith, and A. Schuerr, “Virtual network embedding: Ensuring correctness and optimality by construction using model transformation and integer linear programming techniques,” *Software and Systems Modeling*, vol. 20, pp. 1299–1332, 2021.
+- [3] V. K. Tchendji, Y. F. Yankam, and I. C. Kombou Sihomnou, “Game theory-based dynamic resource allocations scheme in virtual networks,” *Journal of Information and Telecommunication*, vol. 7, no. 1, pp. 1–28, 2023.
+- [4] F. Li, E. Ge, W. Hu, and R. Xia, “A two-level game theoretic approach for task offloading in mobile edge computing,” *Engineering Applications of Artificial Intelligence*, vol. 136, p. 108819, 2024.
+- [5] K. K. T. G., S. K. Addya, A. Satpathy, and S. G. Koolagudi, “NORD: Node ranking-based efficient virtual network embedding over single domain substrate networks,” *Computer Networks*, vol. 225, p. 109661, 2023.
+- [6] J. Rubio-Loyola and C. Aguilar-Fuster, “Novel initialization functions for metaheuristic-based online virtual network embedding,” *Journal of Network and Systems Management*, vol. 32, p. 46, 2024.
+- [7] A. Satpathy, M. N. Sahoo, C. Swain, P. Bellavista, M. Guizani, K. Muhammad, and S. Bakshi, “Virtual network embedding: Literature assessment, recent advancements, opportunities, and challenges,” *IEEE Communications Surveys & Tutorials*, vol. 27, no. 6, pp. 3861–3914, 2025.
 
 ---
 ---
