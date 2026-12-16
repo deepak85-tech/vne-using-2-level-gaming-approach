@@ -1,0 +1,9 @@
+networkx>=2.8,<4
+numpy
+openpyxl
+Unidecode
+PyYAML
+gurobipy
+setuptools<81
+
+scipy
